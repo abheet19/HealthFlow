@@ -3,7 +3,7 @@ import base64
 import uuid
 from datetime import datetime
 from PIL import Image, ImageDraw, ImageOps, ExifTags
-from docxtpl import InlineImage
+from docform import InlineImage
 
 # Data transformation helpers
 def transform_it(data_it: dict) -> dict:

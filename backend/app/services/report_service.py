@@ -3,7 +3,7 @@ import logging
 import base64
 from io import BytesIO
 from PIL import Image
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from docx.shared import Inches
 from sqlalchemy.orm import Session
 from app.utils import crop_image_circle, process_teeth_data
